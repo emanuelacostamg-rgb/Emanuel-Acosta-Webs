@@ -1,0 +1,9 @@
+title: Emanuel Acosta
+description: Marketing digital y estrategia para negocios
+url: "https://emanuelacosta.tech"
+theme: minima
+permalink: /blog/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
