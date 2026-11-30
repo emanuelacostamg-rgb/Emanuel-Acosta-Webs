@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Título del artículo"
+title: "Cómo crear un Blog completamente gratis"
 description: "Resumen de una o dos frases para Google"
 ---
 
